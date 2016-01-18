@@ -4,9 +4,9 @@ Before you begin doing any programming, there are some things you can do to set 
 
 ## Services to Use
 
-Google Account Setup - to be used for routing emails, cloud storage google.com 
-Gravatar - universal avatar gravatar.com 
-GitHub - cloud based source control github.com 
+* Google Account Setup - to be used for routing emails, cloud storage google.com 
+* Gravatar - universal avatar gravatar.com 
+* GitHub - cloud based source control github.com 
 
 ## Purpose
 
@@ -19,6 +19,7 @@ Cloud storage such as having a Google account allows you to store documents and 
 ## Steps to Take
 
 Optional Step - Setup your Google account (skip if using an existing account such as SFC)
-Step 1 - Setup your Gravatar account
-Step 2 - Setup your GitHub account
-Step 3 - Download GitHub desktop client software
+
+* Step 1 - Setup your Gravatar account
+* Step 2 - Setup your GitHub account
+* Step 3 - Download GitHub desktop client software
